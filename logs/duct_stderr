@@ -1,0 +1,130 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:19:52,839 [    INFO] Validating 98 files
+2026-12-15 02:20:03,391 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:03,730 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:04,120 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:04,172 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:04,907 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:05,075 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:05,135 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:05,225 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:05,279 [    INFO] [1/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150723-1728um_ecephys.nwb: OK
+2026-12-15 02:20:06,017 [    INFO] [2/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150729-2448um_ecephys.nwb: OK
+2026-12-15 02:20:06,206 [    INFO] [3/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150726-2016um_ecephys.nwb: OK
+2026-12-15 02:20:07,144 [    INFO] [4/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150725-1944um_ecephys.nwb: OK
+2026-12-15 02:20:07,940 [    INFO] [5/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150727-2088um_ecephys.nwb: OK
+2026-12-15 02:20:09,021 [    INFO] [6/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150728-2304um_ecephys.nwb: OK
+2026-12-15 02:20:09,876 [    INFO] [7/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150727-2232um_ecephys.nwb: OK
+2026-12-15 02:20:11,454 [    INFO] [8/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150724-1872um_ecephys.nwb: OK
+2026-12-15 02:20:12,186 [    INFO] [9/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150723-1584um_ecephys.nwb: OK
+2026-12-15 02:20:12,376 [    INFO] [10/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150724-1800um_ecephys.nwb: OK
+2026-12-15 02:20:13,571 [    INFO] [11/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150730-2736um_ecephys.nwb: OK
+2026-12-15 02:20:15,629 [    INFO] [12/98] sub-DT8/sub-DT8_ses-20170218-216um-1944um-170218-114724_behavior+ecephys.nwb: OK
+2026-12-15 02:20:15,659 [    INFO] [13/98] sub-DT8/sub-DT8_ses-20170202-72um-576um-170202-092033_behavior+ecephys.nwb: OK
+2026-12-15 02:20:16,238 [    INFO] [14/98] sub-DT8/sub-DT8_ses-20170221-324um-1944um-170221-101929_behavior+ecephys.nwb: OK
+2026-12-15 02:20:17,409 [    INFO] [15/98] sub-DT8/sub-DT8_ses-20170305-468um-2088um-170305-135233_behavior+ecephys.nwb: OK
+2026-12-15 02:20:17,696 [    INFO] [16/98] sub-DT1/sub-DT1_ses-DT1-rLS-20150729-2592um_ecephys.nwb: OK
+2026-12-15 02:20:17,978 [    INFO] [17/98] sub-DT8/sub-DT8_ses-20170216-216um-1944um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:19,383 [    INFO] [18/98] sub-DT8/sub-DT8_ses-20170217-216um-1944um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:19,421 [    INFO] [19/98] sub-DT8/sub-DT8_ses-20170308-612um-2088um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:20,997 [    INFO] [20/98] sub-DT8/sub-DT8_ses-20170211-144um-1944um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:23,628 [    INFO] [21/98] sub-DT8/sub-DT8_ses-20170125-0um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:23,755 [    INFO] [22/98] sub-DT8/sub-DT8_ses-20170201-72um-432um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:23,847 [    INFO] [23/98] sub-DT8/sub-DT8_ses-20170128-0um-72um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:23,971 [    INFO] [24/98] sub-DT8/sub-DT8_ses-20170206-72um-1872um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:24,022 [    INFO] [25/98] sub-DT8/sub-DT8_ses-20170224-324um-2088um-170224-101710_behavior+ecephys.nwb: OK
+2026-12-15 02:20:25,104 [    INFO] [26/98] sub-DT8/sub-DT8_ses-20170215-216um-1944um-170215-140739_behavior+ecephys.nwb: OK
+2026-12-15 02:20:26,190 [    INFO] [27/98] sub-DT8/sub-DT8_ses-20170207-144um-1944um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:26,417 [    INFO] [28/98] sub-DT8/sub-DT8_ses-20170214-216um-1944um-170214-102804_behavior+ecephys.nwb: OK
+2026-12-15 02:20:30,042 [    INFO] [29/98] sub-DT9/sub-DT9_ses-20170525-900um-936um-170525-150124_behavior+ecephys.nwb: OK
+2026-12-15 02:20:30,088 [    INFO] [30/98] sub-DT8/sub-DT8_ses-20170306-468um-2088um-170306-113628_behavior+ecephys.nwb: OK
+2026-12-15 02:20:35,677 [    INFO] [31/98] sub-DT9/sub-DT9_ses-20170526-1116um-1000um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:46,001 [    INFO] [32/98] sub-DT9/sub-DT9_ses-20170518-828um-864um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:49,269 [    INFO] [33/98] sub-DT9/sub-DT9_ses-20170519-864um-900um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:20:56,050 [    INFO] [34/98] sub-DT9/sub-DT9_ses-20170509-468um-36um-170509-103451_behavior+ecephys.nwb: OK
+2026-12-15 02:21:01,588 [    INFO] [35/98] sub-DT9/sub-DT9_ses-20170508-468um-36um-170508-102251_behavior+ecephys.nwb: OK
+2026-12-15 02:21:04,453 [    INFO] [36/98] sub-DT9/sub-DT9_ses-20170507-468um-36um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:07,724 [    INFO] [37/98] sub-DT9/sub-DT9_ses-20170428-0um-0um-merge_ecephys.nwb: OK
+2026-12-15 02:21:09,557 [    INFO] [38/98] sub-DT9/sub-DT9_ses-20170504-396um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:10,213 [    INFO] [39/98] sub-DT9/sub-DT9_ses-20170501-216um-0um-170501-112210_behavior+ecephys.nwb: OK
+2026-12-15 02:21:11,647 [    INFO] [40/98] sub-DT9/sub-DT9_ses-20170430-0um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:17,157 [    INFO] [41/98] sub-DT7/sub-DT7_ses-20170315-288um-0um-170315-191240_behavior+ecephys.nwb: OK
+2026-12-15 02:21:17,781 [    INFO] [42/98] sub-DT9/sub-DT9_ses-20170505-396um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:25,334 [    INFO] [43/98] sub-DT9/sub-DT9_ses-20170521-900um-936um-170521-125602_behavior+ecephys.nwb: OK
+2026-12-15 02:21:26,137 [    INFO] [44/98] sub-DT9/sub-DT9_ses-20170506-468um-36um-170506-111835_behavior+ecephys.nwb: OK
+2026-12-15 02:21:28,556 [    INFO] [45/98] sub-DT7/sub-DT7_ses-20170316-288um-0um-merge_ecephys.nwb: OK
+2026-12-15 02:21:33,505 [    INFO] [46/98] sub-DT9/sub-DT9_ses-20170429-0um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:34,899 [    INFO] [47/98] sub-DT7/sub-DT7_ses-20170321-216um-0um-170321-120259_behavior+ecephys.nwb: OK
+2026-12-15 02:21:38,936 [    INFO] [48/98] sub-DT7/sub-DT7_ses-20170317-288um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:39,050 [    INFO] [49/98] sub-DT7/sub-DT7_ses-20170406-864um-1152um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:39,147 [    INFO] [50/98] sub-DT7/sub-DT7_ses-20170407-936um-1152um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:43,159 [    INFO] [51/98] sub-DT7/sub-DT7_ses-20170325-576um-360um-170325-125511_behavior+ecephys.nwb: OK
+2026-12-15 02:21:43,430 [    INFO] [52/98] sub-DT9/sub-DT9_ses-20170502-288um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:48,220 [    INFO] [53/98] sub-DT7/sub-DT7_ses-20170327-864um-360um-170327-115803_ecephys.nwb: OK
+2026-12-15 02:21:48,343 [    INFO] [54/98] sub-DT7/sub-DT7_ses-20170315-216um-0um-merge_ecephys.nwb: OK
+2026-12-15 02:21:48,953 [    INFO] [55/98] sub-DT7/sub-DT7_ses-20170409-1152um-1152um-170409-115803_behavior+ecephys.nwb: OK
+2026-12-15 02:21:49,483 [    INFO] [56/98] sub-DT7/sub-DT7_ses-20170319-288um-0um-170319-123708_ecephys.nwb: OK
+2026-12-15 02:21:49,787 [    INFO] [57/98] sub-DT7/sub-DT7_ses-20170324-576um-144um-170324-123932_behavior+ecephys.nwb: OK
+2026-12-15 02:21:51,903 [    INFO] [58/98] sub-DT7/sub-DT7_ses-20170401-864um-936um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:21:52,557 [    INFO] [59/98] sub-DT7/sub-DT7_ses-20170410-1152um-1152um-170410-102443_behavior+ecephys.nwb: OK
+2026-12-15 02:22:04,503 [    INFO] [60/98] sub-DT7/sub-DT7_ses-20170412-1440um-1170um-170412-103153_behavior+ecephys.nwb: OK
+2026-12-15 02:22:08,204 [    INFO] [61/98] sub-DT7/sub-DT7_ses-20170408-936um-1152um-merge_ecephys.nwb: OK
+2026-12-15 02:22:09,979 [    INFO] [62/98] sub-DT7/sub-DT7_ses-20170405-864um-1152um-170405-102118_behavior+ecephys.nwb: OK
+2026-12-15 02:22:10,078 [    INFO] [63/98] sub-DT7/sub-DT7_ses-20170314-72um-0um-170314-181434_ecephys.nwb: OK
+2026-12-15 02:22:11,241 [    INFO] [64/98] sub-DT7/sub-DT7_ses-20170318-288um-0um-170318-115923_behavior+ecephys.nwb: OK
+2026-12-15 02:22:15,604 [    INFO] [65/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3612um-1360um-20160304-160304-150220_behavior+ecephys.nwb: OK
+2026-12-15 02:22:21,095 [    INFO] [66/98] sub-DT7/sub-DT7_ses-20170320-432um-0um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:22:21,136 [    INFO] [67/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3324um-1000um-20160217-160217-103121_behavior+ecephys.nwb: OK
+2026-12-15 02:22:30,336 [    INFO] [68/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3324um-1144um-20160219-160219-130435_behavior+ecephys.nwb: OK
+2026-12-15 02:22:36,564 [    INFO] [69/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3108um-434um-20160215-160215-161846_ecephys.nwb: OK
+2026-12-15 02:22:37,017 [    INFO] [70/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3396um-1180um-20160220-160220-141839_behavior+ecephys.nwb: OK
+2026-12-15 02:22:44,002 [    INFO] [71/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3468um-1216um-20160223-160223-121321_behavior+ecephys.nwb: OK
+2026-12-15 02:22:46,446 [    INFO] [72/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160228-160228-135001_behavior+ecephys.nwb: OK
+2026-12-15 02:22:49,208 [    INFO] [73/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3468um-1216um-20160222-160222-120902_behavior+ecephys.nwb: OK
+2026-12-15 02:22:59,889 [    INFO] [74/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3036um-362um-20160215-160215-122710_behavior+ecephys.nwb: OK
+2026-12-15 02:23:08,044 [    INFO] [75/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys.nwb: OK
+2026-12-15 02:23:10,769 [    INFO] [76/98] sub-DT5/sub-DT5_ses-20161021-1840um-2412um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:18,637 [    INFO] [77/98] sub-DT5/sub-DT5_ses-20161019-1624um-2340um-161019-095311_behavior+ecephys.nwb: OK
+2026-12-15 02:23:20,241 [    INFO] [78/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3468um-1252um-20160226-160226-124132_behavior+ecephys.nwb: OK
+2026-12-15 02:23:25,915 [    INFO] [79/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3396um-1180um-20160221-160221-135947_behavior+ecephys.nwb: OK
+2026-12-15 02:23:28,293 [    INFO] [80/98] sub-DT5/sub-DT5_ses-20161031-2088um-2232um-161031-104001_behavior+ecephys.nwb: OK
+2026-12-15 02:23:28,532 [    INFO] [81/98] sub-DT5/sub-DT5_ses-20161014-1296um-1476um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:29,757 [    INFO] [82/98] sub-DT5/sub-DT5_ses-20161029-2016um-2232um-merge_ecephys.nwb: OK
+2026-12-15 02:23:32,734 [    INFO] [83/98] sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3468um-1216um-20160225-160225-130701_behavior+ecephys.nwb: OK
+2026-12-15 02:23:37,584 [    INFO] [84/98] sub-DT5/sub-DT5_ses-20161027-1944um-2232um-161027-194125_behavior+ecephys.nwb: OK
+2026-12-15 02:23:38,680 [    INFO] [85/98] sub-DT5/sub-DT5_ses-20161023-1872um-2448um-161023-123504_behavior+ecephys.nwb: 1 issue
+2026-12-15 02:23:39,292 [    INFO] [86/98] sub-DT5/sub-DT5_ses-20161007-720um-720um-merge_ecephys.nwb: OK
+2026-12-15 02:23:44,987 [    INFO] [87/98] sub-DT5/sub-DT5_ses-20161011-972um-1224um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:45,934 [    INFO] [88/98] sub-DT5/sub-DT5_ses-20161015-1368um-1476um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:46,413 [    INFO] [89/98] sub-DT5/sub-DT5_ses-20161030-2052um-2232um-161030-111142_behavior+ecephys.nwb: OK
+2026-12-15 02:23:50,979 [    INFO] [90/98] sub-DT5/sub-DT5_ses-20161020-1768um-2376um-161020-102642_behavior+ecephys.nwb: OK
+2026-12-15 02:23:52,979 [    INFO] [91/98] sub-DT5/sub-DT5_ses-20161101-2088um-2232um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:56,608 [    INFO] [92/98] sub-DT5/sub-DT5_ses-20161026-1944um-2232um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:58,627 [    INFO] [93/98] sub-DT5/sub-DT5_ses-20161016-1368um-1476um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:23:58,687 [    INFO] [94/98] sub-DT5/sub-DT5_ses-20161008-792um-864um-merge_ecephys.nwb: OK
+2026-12-15 02:23:59,976 [    INFO] [95/98] sub-DT5/sub-DT5_ses-20161018-1552um-2304um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:24:04,723 [    INFO] [96/98] sub-DT5/sub-DT5_ses-20161104-2124um-2232um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:24:06,114 [    INFO] [97/98] sub-DT5/sub-DT5_ses-20161025-1944um-2232um-merge_behavior+ecephys.nwb: OK
+2026-12-15 02:24:10,932 [    INFO] [98/98] sub-DT5/sub-DT5_ses-20161017-1440um-2016um-merge_ecephys.nwb: OK
+2026-12-15 02:24:12,048 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 99
+By severity:
+  WARNING: 1
+  INFO: 98
+By validator:
+  dandi: 98
+  nwbinspector: 1
+By standard:
+  DANDI-LAYOUT: 98
+  N/A: 1
+2026-12-15 02:24:12,048 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.19.50Z-4046.log
+2026-12-15 02:24:12,606 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.24.12Z-26895.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
